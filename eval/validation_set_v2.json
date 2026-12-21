@@ -1,0 +1,792 @@
+[
+  {
+    "query_id": "q01",
+    "question": "How is the linearly combined metric g_tau defined for entire self-shrinking solutions to Lagrangian mean curvature flow in Huang, Ou, and Wang?",
+    "relevant_doc_pages": [
+      "1904.07713v1_On_the_entire_self-shrinking_solutions_to_Lagrangian_mean_cu.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "1904.07713v1_On_the_entire_self-shrinking_solutions_to_Lagrangian_mean_cu.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "g_tau = sin(tau)*delta_0 + cos(tau)*g_0 combining Euclidean and pseudo-Euclidean metrics."
+  },
+  {
+    "query_id": "q02",
+    "question": "What improvement to Calabi's Bernstein-type theorem for zero mean curvature entire graphs in Lorentz-Minkowski space L3 is proved using fluid mechanical duality?",
+    "relevant_doc_pages": [
+      "1904.08046v2_Improvement_of_the_Bernstein-type_theorem_for_space-like_zer.pdf:p1",
+      "1904.08046v2_Improvement_of_the_Bernstein-type_theorem_for_space-like_zer.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "1904.08046v2_Improvement_of_the_Bernstein-type_theorem_for_space-like_zer.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Zero mean curvature entire graph in L3 without time-like points (only space-like and light-like points) is a plane; Chaplygin gas duality."
+  },
+  {
+    "query_id": "q03",
+    "question": "What are the three known families of S1-symmetric static vacuum black hole solutions discussed in Reiris and Peraza's classification?",
+    "relevant_doc_pages": [
+      "1904.12167v1_A_complete_classification_of_S1-symmetric_static_vacuum_blac.pdf:p1",
+      "1904.12167v1_A_complete_classification_of_S1-symmetric_static_vacuum_blac.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "1904.12167v1_A_complete_classification_of_S1-symmetric_static_vacuum_blac.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Schwarzschild, Boosts, and Myers/Korotkin-Nicolai (M/KN) black holes."
+  },
+  {
+    "query_id": "q04",
+    "question": "What type of ordinary differential equation do Einstein's perfect fluid equations reduce to on a static manifold conformal to a space of constant sectional curvature?",
+    "relevant_doc_pages": [
+      "1905.00114v1_Static_Perfect_Fluids_With_Symmetries.pdf:p1",
+      "1905.00114v1_Static_Perfect_Fluids_With_Symmetries.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "1905.00114v1_Static_Perfect_Fluids_With_Symmetries.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Reduces to a Riccati-type ordinary differential equation."
+  },
+  {
+    "query_id": "q05",
+    "question": "What key idea is used by Shouhei Honda to characterize non-collapsed compact RCD(K, N) spaces and resolve the De Philippis-Gigli conjecture?",
+    "relevant_doc_pages": [
+      "1905.00123v2_New_differential_operator_and_non-collapsed_RCD_spaces.pdf:p1",
+      "1905.00123v2_New_differential_operator_and_non-collapsed_RCD_spaces.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "1905.00123v2_New_differential_operator_and_non-collapsed_RCD_spaces.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Explicit formula of the Laplacian associated to the pull-back Riemannian metric via embedding in L2 using the heat kernel."
+  },
+  {
+    "query_id": "q06",
+    "question": "How is a gradient-like vector field for a Morse function defined in the context of Weinstein structures and Eliashberg's homotopy problem?",
+    "relevant_doc_pages": [
+      "1905.00388v2_Weinstein_Homotopies.pdf:p1",
+      "1905.00388v2_Weinstein_Homotopies.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "1905.00388v2_Weinstein_Homotopies.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "X.phi >= delta(|X|^2 + |d phi|^2) for some delta > 0."
+  },
+  {
+    "query_id": "q07",
+    "question": "What classification and applications are obtained from defining the equivariant holonomy of an invariant connection on a principal U(1)-bundle?",
+    "relevant_doc_pages": [
+      "1905.02664v1_Equivariant_holonomy_of_U_1_-bundles.pdf:p1",
+      "1905.02664v1_Equivariant_holonomy_of_U_1_-bundles.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "1905.02664v1_Equivariant_holonomy_of_U_1_-bundles.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Classifies G-equivariant U(1)-bundles with connection modulo isomorphisms; applications to equivariant prequantization and anomaly cancellation."
+  },
+  {
+    "query_id": "q08",
+    "question": "What gradient estimate holds for positive harmonic functions on a complete Kahler manifold of complex dimension m with Ricci curvature Ric >= -2(m + 1)?",
+    "relevant_doc_pages": [
+      "1905.02769v1_Gradient_estimate_for_harmonic_functions_on_K_hler_manifolds.pdf:p1",
+      "1905.02769v1_Gradient_estimate_for_harmonic_functions_on_K_hler_manifolds.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "1905.02769v1_Gradient_estimate_for_harmonic_functions_on_K_hler_manifolds.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Integral gradient estimates supporting |nabla ln u|^2 <= 4m^2 and sharp p-Laplacian bottom spectrum estimates."
+  },
+  {
+    "query_id": "q09",
+    "question": "What do Ornea and Verbitsky prove about the twisted Dolbeault cohomology H^{0,p}(g, L) of a nilpotent Lie algebra with coefficients in a non-trivial 1-dimensional local system?",
+    "relevant_doc_pages": [
+      "1905.02806v2_Twisted_Dolbeault_cohomology_of_nilpotent_Lie_algebras.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "1905.02806v2_Twisted_Dolbeault_cohomology_of_nilpotent_Lie_algebras.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "It vanishes (Dolbeault version of Dixmier's and Alaniya's theorem), implying the twisted Console-Fino theorem is false."
+  },
+  {
+    "query_id": "q10",
+    "question": "How is the Dehn-type functional gamma(M) defined for compact Riemannian 2d-manifolds M in Oliver Knill's paper, and how does delta(M) = gamma(M) - chi(M) behave?",
+    "relevant_doc_pages": [
+      "2005.11874v2_A_Dehn_type_quantity_for_Riemannian_manifolds.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "2005.11874v2_A_Dehn_type_quantity_for_Riemannian_manifolds.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Integral of averaged products of d sectional curvatures over orthonormal frames; metric dependent unlike Gauss-Bonnet-Chern chi(M)."
+  },
+  {
+    "query_id": "q11",
+    "question": "Under what integral condition on the Hodge-de Rham decomposition X = nabla h + Y is a compact k-Yamabe soliton guaranteed to be gradient?",
+    "relevant_doc_pages": [
+      "2006.00501v1_Triviality_results_for_compact_k-Yamabe_solitons.pdf:p1",
+      "2006.00501v1_Triviality_results_for_compact_k-Yamabe_solitons.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2006.00501v1_Triviality_results_for_compact_k-Yamabe_solitons.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Theorem 1.3: integral of Ric(nabla h, Y) dv_g <= 0."
+  },
+  {
+    "query_id": "q12",
+    "question": "In Schiemanowski's paper on limit spaces with Lp curvature bounds (p > n/2), what structure does the regular set X_reg carry in the pointed Gromov-Hausdorff limit?",
+    "relevant_doc_pages": [
+      "2006.01024v1_On_limit_spaces_of_Riemannian_manifolds_with_volume_and_inte.pdf:p1",
+      "2006.01024v1_On_limit_spaces_of_Riemannian_manifolds_with_volume_and_inte.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "2006.01024v1_On_limit_spaces_of_Riemannian_manifolds_with_volume_and_inte.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "X_reg carries the structure of a C^alpha Riemannian manifold (X_reg, g_reg), alpha in (0, 2 - n/p)."
+  },
+  {
+    "query_id": "q13",
+    "question": "How does Yifan Guo extend Bochner's theorem to the measure-preserving isometry group Iso(X, d, m) of compact metric measure spaces with synthetic negative Ricci curvature?",
+    "relevant_doc_pages": [
+      "2006.04092v3_The_Measure_Preserving_Isometry_Groups_of_Metric_Measure_Spa.pdf:p1",
+      "2006.04092v3_The_Measure_Preserving_Isometry_Groups_of_Metric_Measure_Spa.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2006.04092v3_The_Measure_Preserving_Isometry_Groups_of_Metric_Measure_Spa.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Shows Iso(X, d, m) is finite for compact metric measure spaces with synthetic negative Ricci curvature in Sturm's sense."
+  },
+  {
+    "query_id": "q14",
+    "question": "What do Lynch and Nguyen prove about asymptotically convex behavior and singular rescalings for compact quadratically pinched high-codimension mean curvature flow?",
+    "relevant_doc_pages": [
+      "2006.05227v1_Convexity_Estimates_for_High_Codimension_Mean_Curvature_Flow.pdf:p1",
+      "2006.05227v1_Convexity_Estimates_for_High_Codimension_Mean_Curvature_Flow.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2006.05227v1_Convexity_Estimates_for_High_Codimension_Mean_Curvature_Flow.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "At a singular time, a rescaling converges to a smooth codimension-one convex limiting flow moving by translation."
+  },
+  {
+    "query_id": "q15",
+    "question": "What rigidity theorem does Hiesmayr prove for Morse index five critical points of the Allen-Cahn equation on the three-sphere S3?",
+    "relevant_doc_pages": [
+      "2007.08701v1_Rigidity_of_low_index_solutions_on_S_3_via_a_Frankel_theorem.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "2007.08701v1_Rigidity_of_low_index_solutions_on_S_3_via_a_Frankel_theorem.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Critical points with Morse index five are symmetric functions vanishing on a Clifford torus and realize the fifth min-max width."
+  },
+  {
+    "query_id": "q16",
+    "question": "How does Andras Vasy's semiclassical approach to inverting the geodesic X-ray transform avoid layer stripping under convexity assumptions?",
+    "relevant_doc_pages": [
+      "2012.14307v1_A_semiclassical_approach_to_geometric_X-ray_transforms_in_th.pdf:p1",
+      "2012.14307v1_A_semiclassical_approach_to_geometric_X-ray_transforms_in_th.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "2012.14307v1_A_semiclassical_approach_to_geometric_X-ray_transforms_in_th.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Shows the semiclassically modified normal operator A is a left-invertible elliptic order -1 pseudodifferential operator."
+  },
+  {
+    "query_id": "q17_unanswerable",
+    "question": "What CRISPR-Cas9 gene editing efficiency rates were reported in clinical trials for sickle cell anemia?",
+    "relevant_doc_pages": [],
+    "relevant_filenames": [],
+    "is_answerable": false,
+    "notes": "Out-of-domain biomedical question to test hallucination abstention (FR8)."
+  },
+  {
+    "query_id": "q18_unanswerable",
+    "question": "What was the quarterly revenue growth of TSMC's 3nm semiconductor foundry division in Q4 2025?",
+    "relevant_doc_pages": [],
+    "relevant_filenames": [],
+    "is_answerable": false,
+    "notes": "Out-of-domain financial question to test hallucination abstention (FR8)."
+  },
+  {
+    "query_id": "q19_unanswerable",
+    "question": "What hyperparameter learning rate schedule and batch size did GPT-4 use during pretraining according to the dataset?",
+    "relevant_doc_pages": [],
+    "relevant_filenames": [],
+    "is_answerable": false,
+    "notes": "Out-of-domain LLM training question to test hallucination abstention (FR8)."
+  },
+  {
+    "query_id": "q20_unanswerable",
+    "question": "What exact numerical lattice QCD value for the proton anomalous magnetic moment was computed in these papers?",
+    "relevant_doc_pages": [],
+    "relevant_filenames": [],
+    "is_answerable": false,
+    "notes": "Plausible scientific question absent from the Differential Geometry corpus (FR8)."
+  },
+  {
+    "query_id": "q21",
+    "question": "In time-dependent scattering theory for the Schrodinger operator on manifolds with long-range ends, how are the time-dependent wave operators W± related to the stationary wave operators F±?",
+    "relevant_doc_pages": [
+      "1905.02942v1_Time-dependent_scattering_theory_on_manifolds.pdf:p1",
+      "1905.02942v1_Time-dependent_scattering_theory_on_manifolds.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "1905.02942v1_Time-dependent_scattering_theory_on_manifolds.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "F± = (W±)*; existence via the Cook-Kuroda method; asymptotic completeness follows; covers asymptotically Euclidean and hyperbolic ends."
+  },
+  {
+    "query_id": "q22",
+    "question": "Which Banach manifold models represent the homotopy types BU x Z and U in the smooth classifying-space construction of differential K-theory, and which compactness hypothesis do they avoid?",
+    "relevant_doc_pages": [
+      "1905.03059v1_Smooth_classifying_spaces_for_differential_K_-theory.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "1905.03059v1_Smooth_classifying_spaces_for_differential_K_-theory.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Norm completions of the stable Grassmannian and the stable unitary group; no compactness assumption on the manifold; groups isomorphic to the unique differential extension of K-theory admitting S1-integration."
+  },
+  {
+    "query_id": "q23",
+    "question": "For which sub-Riemannian equations are fundamental solutions constructed in the Heisenberg group and Grushin-type planes, and how do these solutions behave in the limits p -> infinity and L -> 0?",
+    "relevant_doc_pages": [
+      "1906.01467v1_Generalizations_of_the_Drift_Laplace_Equation_in_the_Heisenb.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "1906.01467v1_Generalizations_of_the_Drift_Laplace_Equation_in_the_Heisenb.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "p-Laplace equations with drift terms; fundamental solutions generalizing Beals-Gaveau-Greiner; stable as p -> infinity and as the drift parameter L -> 0, recovering the standard p-Laplace equation."
+  },
+  {
+    "query_id": "q24",
+    "question": "What condition characterizes C1_H regularity of intrinsic graphs with horizontal target in arbitrary Carnot groups, and in which step does the refined horizontal-regularity criterion hold?",
+    "relevant_doc_pages": [
+      "2005.11390v1_Characterizations_of_uniformly_differentiable_co-horizontal.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "2005.11390v1_Characterizations_of_uniformly_differentiable_co-horizontal.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "C1_H regular exactly when the map is uniformly intrinsically differentiable; characterized by Holder properties along projections of left-invariant vector fields; refined criterion in step-2 groups, impossible already in step 3; area formula as by-product."
+  },
+  {
+    "query_id": "q25",
+    "question": "What rigidity result is proved for radial extremal Kaehler metrics induced by a finite-dimensional complex space form?",
+    "relevant_doc_pages": [
+      "2006.02101v1_Extremal_Kaehler_metrics_induced_by_finite_or_infinite_dimen.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "2006.02101v1_Extremal_Kaehler_metrics_induced_by_finite_or_infinite_dimen.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "If g is radial and the ambient space is finite dimensional, then (M, g) is itself a complex space form; the infinite-dimensional case needs constant scalar curvature and a well-behaved metric."
+  },
+  {
+    "query_id": "q26",
+    "question": "What is proved about standard compact Clifford-Klein forms of simple non-compact Lie groups, and what classification is conjectured for locally homogeneous Einstein compact manifolds?",
+    "relevant_doc_pages": [
+      "2006.04195v1_On_locally_homogeneous_pseudo-Riemannian_compact_einstein_ma.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "2006.04195v1_On_locally_homogeneous_pseudo-Riemannian_compact_einstein_ma.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Every standard compact Clifford-Klein form of a simple non-compact Lie group admits at least one Einstein metric; conjecture that these are essentially the only locally homogeneous Einstein Riemannian compact manifolds, guided by Kobayashi's conjecture."
+  },
+  {
+    "query_id": "q27",
+    "question": "How is the Pearson correlation extended to Riemannian manifolds, and what does the resulting Riemann-Pearson correlation reduce to on cutting planes of tangent spaces?",
+    "relevant_doc_pages": [
+      "2006.04215v2_A_Generalization_of_the_Pearson_Correlation_to_Riemannian_Ma.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "2006.04215v2_A_Generalization_of_the_Pearson_Correlation_to_Riemannian_Ma.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Linear multidimensional generalization followed by a nonlinear generalization to principal manifolds; on tangent-space cutting planes it equals the Pearson correlation and is normalized with respect to the manifold."
+  },
+  {
+    "query_id": "q28",
+    "question": "What decomposition and slice theorems are obtained for the space of Riemannian metrics on a compact manifold with non-empty boundary when a conformal class on the boundary is fixed?",
+    "relevant_doc_pages": [
+      "2007.08776v3_Decompositions_of_the_space_of_Riemannian_metrics_on_a_compa.pdf:p1",
+      "2007.08776v3_Decompositions_of_the_space_of_Riemannian_metrics_on_a_compa.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2007.08776v3_Decompositions_of_the_space_of_Riemannian_metrics_on_a_compa.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Koiso-type decomposition theorem and Ebin-type slice theorem for metrics with a fixed conformal class on the boundary; boundary conditions include zero mean curvature and prescribed 1-jets; corollary characterizes relative Einstein metrics."
+  },
+  {
+    "query_id": "q29",
+    "question": "How are spacelike and timelike Weingarten rotational surfaces in three-dimensional de Sitter space classified when the principal curvatures satisfy kappa = a*lambda + b or kappa = a*lambda^m?",
+    "relevant_doc_pages": [
+      "2007.10006v1_On_rotational_surfaces_in_3_dimensional_de_Sitter_space_with.pdf:p1",
+      "2007.10006v1_On_rotational_surfaces_in_3_dimensional_de_Sitter_space_with.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2007.10006v1_On_rotational_surfaces_in_3_dimensional_de_Sitter_space_with.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Profile curves are determined via the principal curvature; surfaces are classified for special choices of a, b, m, recovering constant mean curvature and constant Gaussian curvature cases in de Sitter 3-space."
+  },
+  {
+    "query_id": "q30",
+    "question": "Under which assumptions on the metric and on free boundary minimal hypersurfaces does min-max theory yield a sequence of equidistributed properly embedded free boundary minimal hypersurfaces?",
+    "relevant_doc_pages": [
+      "2008.04425v3_Locally_Maximizing_Metric_of_Width_on_Manifolds_with_Boundar.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "2008.04425v3_Locally_Maximizing_Metric_of_Width_on_Manifolds_with_Boundar.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Dimensions 2 <= n <= 6; g is a local maximizer of the normalized width in its conformal class; all embedded free boundary minimal hypersurfaces are properly embedded; the sequence has index zero or one and area at most W(M, g)."
+  },
+  {
+    "query_id": "q31",
+    "question": "How many orbits does local Clifford equivalence produce in the two-qubit Clifford group, how large is each orbit, and how many other orbits does the CZ gate connect each orbit to?",
+    "relevant_doc_pages": [
+      "2008.04714v1_Controlled_not_connectivity_in_the_Clifford_group.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "2008.04714v1_Controlled_not_connectivity_in_the_Clifford_group.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "20 orbits of 4608 matrices each; CZ O_i meets 9 other orbits with 512 matrices in each intersection; every Clifford gate is preparable with local gates and at most three CZ gates."
+  },
+  {
+    "query_id": "q32",
+    "question": "What Hodge-theoretic properties are established for Oeljeklaus-Toma manifolds, including harmonic representatives and Dolbeault formality?",
+    "relevant_doc_pages": [
+      "2008.06649v2_Remarks_on_Dolbeault_cohomology_of_Oeljeklaus-Toma_manifolds.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "2008.06649v2_Remarks_on_Dolbeault_cohomology_of_Oeljeklaus-Toma_manifolds.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Explicit harmonic representatives of Dolbeault cohomology; manifolds are geometrically Dolbeault formal; explicit harmonic representatives of Bott-Chern cohomology for type (s, 1); Angella-Tomassini inequality studied."
+  },
+  {
+    "query_id": "q33",
+    "question": "How is the nu-invariant of Joyce's compact torsion-free G2-manifolds computed, and which spectral formula is used?",
+    "relevant_doc_pages": [
+      "2008.07239v1_Computing_-invariants_of_Joyce_s_compact_G_2_-manifolds.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "2008.07239v1_Computing_-invariants_of_Joyce_s_compact_G_2_-manifolds.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Invariant in Z/48; spectral formula nu = 3*eta(BM) - 24*eta(DM) + 24*(1 + b1(M)) mod 48; computed for many generalized Kummer construction examples."
+  },
+  {
+    "query_id": "q34",
+    "question": "What kind of constant mean curvature surfaces are constructed by combining the DPW method with the opening-nodes technique in the co-planar case?",
+    "relevant_doc_pages": [
+      "2008.07461v1_Opening_nodes_in_the_DPW_method_co-planar_case.pdf:p1"
+    ],
+    "relevant_filenames": [
+      "2008.07461v1_Opening_nodes_in_the_DPW_method_co-planar_case.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Embedded positive constant mean curvature surfaces with Delaunay ends in Euclidean space, with no restriction on genus or number of ends; the DPW potential is a perturbation of spherical and catenoidal potentials."
+  },
+  {
+    "query_id": "q35_unanswerable",
+    "question": "What sensitivity and specificity did the FDA-approved multi-cancer early detection blood test achieve in its 2025 validation cohort?",
+    "relevant_doc_pages": [],
+    "relevant_filenames": [],
+    "is_answerable": false,
+    "notes": "Biomedical diagnostics question absent from the differential geometry corpus."
+  },
+  {
+    "query_id": "q36_unanswerable",
+    "question": "What is the latest measured uncertainty on the Higgs boson mass from the High-Luminosity LHC run?",
+    "relevant_doc_pages": [],
+    "relevant_filenames": [],
+    "is_answerable": false,
+    "notes": "Particle physics question absent from the corpus."
+  },
+  {
+    "query_id": "q37_unanswerable",
+    "question": "What batch size and learning-rate warmup schedule were used to pretrain the GPT-4 model?",
+    "relevant_doc_pages": [],
+    "relevant_filenames": [],
+    "is_answerable": false,
+    "notes": "Large-language-model training question absent from the corpus."
+  },
+  {
+    "query_id": "q38_unanswerable",
+    "question": "What was the Eurozone annual inflation rate in November 2025?",
+    "relevant_doc_pages": [],
+    "relevant_filenames": [],
+    "is_answerable": false,
+    "notes": "Macroeconomics question absent from the corpus."
+  },
+  {
+    "query_id": "q39_unanswerable",
+    "question": "What annealing temperatures are recommended for synthesizing monolayer molybdenum disulfide by chemical vapor deposition?",
+    "relevant_doc_pages": [],
+    "relevant_filenames": [],
+    "is_answerable": false,
+    "notes": "Materials science question absent from the corpus."
+  },
+  {
+    "query_id": "q40_unanswerable",
+    "question": "How did the 2008 global financial crisis affect subprime mortgage default rates in the United States?",
+    "relevant_doc_pages": [],
+    "relevant_filenames": [],
+    "is_answerable": false,
+    "notes": "Economic history question absent from the corpus."
+  },
+  {
+    "query_id": "q41",
+    "question": "What do Theorems 1.2 and 1.3 conclude for C2 solutions of the logarithmic and arctangent Hessian quotient equations that satisfy the stated Hessian bounds, in the angle ranges 0 < tau < pi/4 and pi/4 < tau < pi/2?",
+    "relevant_doc_pages": [
+      "1904.07713v1_On_the_entire_self-shrinking_solutions_to_Lagrangian_mean_cu.pdf:p4"
+    ],
+    "relevant_filenames": [
+      "1904.07713v1_On_the_entire_self-shrinking_solutions_to_Lagrangian_mean_cu.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "The solution must be a quadratic polynomial; explicit representation with a symmetric matrix A and the eigenvalues of A is given."
+  },
+  {
+    "query_id": "q42",
+    "question": "Which fluid-mechanical duality and which half-space theorem are used to prove that a non-planar entire ZMC graph with a space-like part must admit a non-degenerate light-like point?",
+    "relevant_doc_pages": [
+      "1904.08046v2_Improvement_of_the_Bernstein-type_theorem_for_space-like_zer.pdf:p4"
+    ],
+    "relevant_filenames": [
+      "1904.08046v2_Improvement_of_the_Bernstein-type_theorem_for_space-like_zer.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Fluid mechanical duality together with the Hoffman-Meeks half-space theorem for minimal surfaces in E3 proves Theorem A."
+  },
+  {
+    "query_id": "q43",
+    "question": "Which of the three known S1-symmetric static vacuum black hole families has non-trivial topology and is asymptotically Kasner?",
+    "relevant_doc_pages": [
+      "1904.12167v1_A_complete_classification_of_S1-symmetric_static_vacuum_blac.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "1904.12167v1_A_complete_classification_of_S1-symmetric_static_vacuum_blac.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "The Myers/Korotkin-Nicolai (M/KN) family; non-trivial topology, asymptotically Kasner."
+  },
+  {
+    "query_id": "q44",
+    "question": "Under the hypotheses of Theorem 1, what ordinary differential equation must the conformal factor f satisfy on (M^n_kappa, h^-2 g_kappa)?",
+    "relevant_doc_pages": [
+      "1905.00114v1_Static_Perfect_Fluids_With_Symmetries.pdf:p4"
+    ],
+    "relevant_filenames": [
+      "1905.00114v1_Static_Perfect_Fluids_With_Symmetries.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "(n - 2) h''/h - 2 (h'/h)(f'/f) - f''/f = 0."
+  },
+  {
+    "query_id": "q45",
+    "question": "In the characterization of non-collapsed RCD(K, N) spaces, which condition on eigenfunctions of the Laplacian and which volume-growth condition are equivalent to the space being RCD(K, n) with normalized measure?",
+    "relevant_doc_pages": [
+      "1905.00123v2_New_differential_operator_and_non-collapsed_RCD_spaces.pdf:p2",
+      "1905.00123v2_New_differential_operator_and_non-collapsed_RCD_spaces.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "1905.00123v2_New_differential_operator_and_non-collapsed_RCD_spaces.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Delta f = tr(Hess f) in L2 for all eigenfunctions; m(B_r(x)) >= C r^n for all x and r in (0, 1); then m = m(X)/H^n(X) H^n."
+  },
+  {
+    "query_id": "q46",
+    "question": "What does Theorem 1.3 say about two flexible Weinstein structures on the same cobordism of dimension 2n > 4 that coincide near the negative boundary?",
+    "relevant_doc_pages": [
+      "1905.00388v2_Weinstein_Homotopies.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "1905.00388v2_Weinstein_Homotopies.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "For any homotopy of non-degenerate 2-forms rel Op(d- W) connecting omega_0 and omega_1, there is a homotopy of flexible Weinstein structures connecting them."
+  },
+  {
+    "query_id": "q47",
+    "question": "What does the main theorem establish for the twisted Dolbeault cohomology H^{0,p}(g, L) of a nilpotent Lie algebra with coefficients in a non-trivial one-dimensional local system?",
+    "relevant_doc_pages": [
+      "1905.02806v2_Twisted_Dolbeault_cohomology_of_nilpotent_Lie_algebras.pdf:p1",
+      "1905.02806v2_Twisted_Dolbeault_cohomology_of_nilpotent_Lie_algebras.pdf:p4"
+    ],
+    "relevant_filenames": [
+      "1905.02806v2_Twisted_Dolbeault_cohomology_of_nilpotent_Lie_algebras.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "The twisted Dolbeault cohomology vanishes, a Dolbeault analogue of the Dixmier/Alaniya theorem; it implies the twisted Console-Fino theorem is false."
+  },
+  {
+    "query_id": "q48",
+    "question": "What integral condition characterizes when a compact k-Yamabe soliton is gradient, and what triviality follows for k >= 2 when the Ricci curvature is nonpositive?",
+    "relevant_doc_pages": [
+      "2006.00501v1_Triviality_results_for_compact_k-Yamabe_solitons.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2006.00501v1_Triviality_results_for_compact_k-Yamabe_solitons.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Gradient iff the integral of Ric(grad h, Y) is <= 0 for X = grad h + Y; Corollary 1.5: compact k-Yamabe soliton with k >= 2 and nonpositive Ricci curvature is trivial."
+  },
+  {
+    "query_id": "q49",
+    "question": "In the L^p curvature setting with p > n/2, in which topology does the sequence converge on the regular set X_reg of the pointed Gromov-Hausdorff limit?",
+    "relevant_doc_pages": [
+      "2006.01024v1_On_limit_spaces_of_Riemannian_manifolds_with_volume_and_inte.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "2006.01024v1_On_limit_spaces_of_Riemannian_manifolds_with_volume_and_inte.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Pointed, volume-exhausted C^alpha Cheeger-Gromov topology, with X_reg a C^alpha Riemannian manifold."
+  },
+  {
+    "query_id": "q50",
+    "question": "In Theorem 1.1 on radial extremal Kaehler metrics, what are the conclusions when the finite-dimensional ambient complex space form has c <= 0 versus c > 0?",
+    "relevant_doc_pages": [
+      "2006.02101v1_Extremal_Kaehler_metrics_induced_by_finite_or_infinite_dimen.pdf:p4"
+    ],
+    "relevant_filenames": [
+      "2006.02101v1_Extremal_Kaehler_metrics_induced_by_finite_or_infinite_dimen.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "c <= 0: (M, g) is a complex space form of holomorphic sectional curvature c and the immersion is totally geodesic. c > 0: M is an open subset of CP^n and g is an integer multiple of g_c^n."
+  },
+  {
+    "query_id": "q51",
+    "question": "What finiteness result is proved for isometry groups of closed weighted Riemannian manifolds with negative N-Bakry-Emery Ricci tensor?",
+    "relevant_doc_pages": [
+      "2006.04092v3_The_Measure_Preserving_Isometry_Groups_of_Metric_Measure_Spa.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "2006.04092v3_The_Measure_Preserving_Isometry_Groups_of_Metric_Measure_Spa.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Theorem 1.5: if Ric_{N,m} < 0 for some n <= N <= infinity, then Iso(M, g, m) is finite; Corollary 1.4 covers the infinity-Bakry-Emery case."
+  },
+  {
+    "query_id": "q52",
+    "question": "Which duality and which classification are the main ingredients in the proof that every standard triple of a simple non-compact Lie group yields a compact Clifford-Klein form with an Einstein metric?",
+    "relevant_doc_pages": [
+      "2006.04195v1_On_locally_homogeneous_pseudo-Riemannian_compact_einstein_ma.pdf:p3",
+      "2006.04195v1_On_locally_homogeneous_pseudo-Riemannian_compact_einstein_ma.pdf:p7"
+    ],
+    "relevant_filenames": [
+      "2006.04195v1_On_locally_homogeneous_pseudo-Riemannian_compact_einstein_ma.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Duality between homogeneous spaces of semisimple Lie groups of compact and non-compact type, plus the classification of Onishchik triples; the proof is a case-by-case analysis."
+  },
+  {
+    "query_id": "q53",
+    "question": "In the derivation generalizing Pearson correlation, which identity shows that the Pearson coefficient is the geometric mean of the two regression slopes?",
+    "relevant_doc_pages": [
+      "2006.04215v2_A_Generalization_of_the_Pearson_Correlation_to_Riemannian_Ma.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2006.04215v2_A_Generalization_of_the_Pearson_Correlation_to_Riemannian_Ma.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "beta_x beta_y = rho_xy^2, hence rho is the geometric mean of the slopes."
+  },
+  {
+    "query_id": "q54",
+    "question": "What quantitative estimate in Theorem 1.1 controls the negative part of the first principal eigenvalue along a quadratically pinched mean curvature flow?",
+    "relevant_doc_pages": [
+      "2006.05227v1_Convexity_Estimates_for_High_Codimension_Mean_Curvature_Flow.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2006.05227v1_Convexity_Estimates_for_High_Codimension_Mean_Curvature_Flow.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "lambda_1 >= -epsilon |H| - C_epsilon on M_t for every t; hence the negative part grows slower than |H|."
+  },
+  {
+    "query_id": "q55",
+    "question": "Which min-max width of the Allen-Cahn energy on S3 is realized by a function vanishing on a Clifford torus, and what symmetry does that function have?",
+    "relevant_doc_pages": [
+      "2007.08701v1_Rigidity_of_low_index_solutions_on_S_3_via_a_Frankel_theorem.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2007.08701v1_Rigidity_of_low_index_solutions_on_S_3_via_a_Frankel_theorem.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "The fifth width c_5(S3); the function has the same symmetries as the Clifford torus."
+  },
+  {
+    "query_id": "q56",
+    "question": "What does Theorem 1.2 conclude about the area and index of the free boundary minimal hypersurfaces when no stable one has area below the width?",
+    "relevant_doc_pages": [
+      "2008.04425v3_Locally_Maximizing_Metric_of_Width_on_Manifolds_with_Boundar.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2008.04425v3_Locally_Maximizing_Metric_of_Width_on_Manifolds_with_Boundar.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "A sequence of index-one FBMHs with area exactly W(M, g), satisfying equidistribution with normalization k W(M, g)."
+  },
+  {
+    "query_id": "q57",
+    "question": "Which inequality between Bott-Chern and de Rham cohomology measures how close an Oeljeklaus-Toma manifold of type (s, 1) is to satisfying the ddbar-lemma, and when does equality hold?",
+    "relevant_doc_pages": [
+      "2008.06649v2_Remarks_on_Dolbeault_cohomology_of_Oeljeklaus-Toma_manifolds.pdf:p8"
+    ],
+    "relevant_filenames": [
+      "2008.06649v2_Remarks_on_Dolbeault_cohomology_of_Oeljeklaus-Toma_manifolds.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Sum over p+q=k of dim H^{p,q}_BC + dim H^{n-p,n-q}_BC >= 2 dim H^k(M) for all k <= 2n; equality holds exactly when the ddbar-lemma holds."
+  },
+  {
+    "query_id": "q58",
+    "question": "What formula computes the nu-invariant of a Joyce G2-manifold from the flat orbifold O = T^7/Gamma?",
+    "relevant_doc_pages": [
+      "2008.07239v1_Computing_-invariants_of_Joyce_s_compact_G_2_-manifolds.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2008.07239v1_Computing_-invariants_of_Joyce_s_compact_G_2_-manifolds.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "nu(M, phi_g) = 3 eta(BO) - 24 eta(DO) + 24(1 + b1(O)) mod 48."
+  },
+  {
+    "query_id": "q59",
+    "question": "What does Theorem 1.1 establish about the semiclassically modified normal operator A of the geodesic X-ray transform, and what stability estimate is obtained in Corollary 1.1?",
+    "relevant_doc_pages": [
+      "2012.14307v1_A_semiclassical_approach_to_geometric_X-ray_transforms_in_th.pdf:p2",
+      "2012.14307v1_A_semiclassical_approach_to_geometric_X-ray_transforms_in_th.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "2012.14307v1_A_semiclassical_approach_to_geometric_X-ray_transforms_in_th.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "A is a left-invertible elliptic order -1 pseudodifferential operator; the X-ray transform is injective and ||f|| <= C ||If|| for the stated Sobolev norms."
+  },
+  {
+    "query_id": "q60",
+    "question": "What data of a horizontal weighted graph encodes the layout of spheres and half-Delaunay surfaces in Traizet's opening-nodes construction?",
+    "relevant_doc_pages": [
+      "2008.07461v1_Opening_nodes_in_the_DPW_method_co-planar_case.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2008.07461v1_Opening_nodes_in_the_DPW_method_co-planar_case.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Vertices in R2, a symmetric edge set, rays with endpoints, and non-zero weights tau_jk symmetric on edges."
+  },
+  {
+    "query_id": "q61",
+    "question": "In the classification of left-invariant generalized complex structures on four-dimensional simply connected Lie groups, which cohomology theories are computed for each class, and what are the possible types of such a structure on a four-dimensional Lie algebra?",
+    "relevant_doc_pages": [
+      "2007.07187v1_Left_invariant_generalized_complex_and_K_hler_structures_on.pdf:p1",
+      "2007.07187v1_Left_invariant_generalized_complex_and_K_hler_structures_on.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "2007.07187v1_Left_invariant_generalized_complex_and_K_hler_structures_on.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Invariant generalized Dolbeault, Bott-Chern and Aeppli cohomology; on a four-dimensional Lie algebra the type is 0, 1 or 2."
+  },
+  {
+    "query_id": "q62",
+    "question": "What does it mean for a Dupin hypersurface to be proper, and which numbers of distinct principal curvatures are possible for a compact Dupin hypersurface according to the tautness argument of Thorbergsson?",
+    "relevant_doc_pages": [
+      "2010.06429v1_Dupin_Submanifolds_in_Lie_Sphere_Geometry_updated_version.pdf:p2",
+      "2010.06429v1_Dupin_Submanifolds_in_Lie_Sphere_Geometry_updated_version.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "2010.06429v1_Dupin_Submanifolds_in_Lie_Sphere_Geometry_updated_version.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Proper Dupin: the number of distinct principal curvatures is constant and each curvature is constant along its foliation; Thorbergsson's tautness implies g in {1, 2, 3, 4, 6}."
+  },
+  {
+    "query_id": "q63",
+    "question": "What does Theorem 1.1 prove for quasi-isometric maps from a quotient of a pinched Hadamard manifold to another pinched Hadamard manifold, and under what group-theoretic hypothesis on the acting group?",
+    "relevant_doc_pages": [
+      "2007.03250v1_Harmonic_quasi-isometric_maps_III_quotients_of_Hadamard_mani.pdf:p1",
+      "2007.03250v1_Harmonic_quasi-isometric_maps_III_quotients_of_Hadamard_mani.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "2007.03250v1_Harmonic_quasi-isometric_maps_III_quotients_of_Hadamard_mani.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "For a torsion-free convex cocompact discrete subgroup of isometries, a unique harmonic map within bounded distance of the quasi-isometric (or locally quasi-isometric at infinity) map."
+  },
+  {
+    "query_id": "q64",
+    "question": "Under which quadratic curvature pinching condition is the mean curvature flow with surgery studied for hypersurfaces of the round sphere, and what does Theorem 1.1 conclude about their diffeomorphism type?",
+    "relevant_doc_pages": [
+      "2006.08049v1_Quadratically_pinched_hypersurfaces_of_the_sphere_via_mean_c.pdf:p1",
+      "2006.08049v1_Quadratically_pinched_hypersurfaces_of_the_sphere_via_mean_c.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "2006.08049v1_Quadratically_pinched_hypersurfaces_of_the_sphere_via_mean_c.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Condition |A|^2 < H^2/(n-2) + 4K for n >= 4 and |A|^2 < 3H^2/5 + 8K/3 for n = 3; the hypersurface is diffeomorphic to S^n or a connected sum of S^1 x S^{n-1} and S^n."
+  },
+  {
+    "query_id": "q65",
+    "question": "For bounded domains with bounded intrinsic geometry, what equivalence is proved for compactness of the d-bar-Neumann operator on (0,q)-forms, and which condition on the singular values of the Bergman metric characterizes it in Theorem 1.5?",
+    "relevant_doc_pages": [
+      "2008.05953v2_partial_-Neumann_problem_on_domains_with_bounded_intrinsic_g.pdf:p1",
+      "2008.05953v2_partial_-Neumann_problem_on_domains_with_bounded_intrinsic_g.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "2008.05953v2_partial_-Neumann_problem_on_domains_with_bounded_intrinsic_g.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "N_q is compact iff the smallest relevant singular value sigma_{d-q+1} of the Bergman metric tends to infinity at the boundary; for C^0 boundaries this is equivalent to the boundary containing no q-dimensional analytic varieties."
+  },
+  {
+    "query_id": "q66",
+    "question": "What convergence result is proved for discrete uniformizations of closed surfaces of genus at least 1, and how is the approximation error bounded in terms of the triangulation?",
+    "relevant_doc_pages": [
+      "2008.06744v2_The_Convergence_of_Discrete_Uniformizations_for_Closed_Surfa.pdf:p1",
+      "2008.06744v2_The_Convergence_of_Discrete_Uniformizations_for_Closed_Surfa.pdf:p2"
+    ],
+    "relevant_filenames": [
+      "2008.06744v2_The_Convergence_of_Discrete_Uniformizations_for_Closed_Surfa.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Discrete uniformizations of regular dense geodesic triangulations approximate the continuous uniformization, with error bounded linearly by the maximum triangle size; first convergence result for genus > 1."
+  },
+  {
+    "query_id": "q67",
+    "question": "What improved Morse index bound is proved for min-max minimal hypersurfaces in a closed Riemannian manifold of dimension n+1 >= 3, and how do the multiplicities of the components enter the estimate in Theorem 4?",
+    "relevant_doc_pages": [
+      "2007.14506v2_An_Improved_Morse_Index_Bound_of_Min-Max_Minimal_Hypersurfac.pdf:p1",
+      "2007.14506v2_An_Improved_Morse_Index_Bound_of_Min-Max_Minimal_Hypersurfac.pdf:p3"
+    ],
+    "relevant_filenames": [
+      "2007.14506v2_An_Improved_Morse_Index_Bound_of_Min-Max_Minimal_Hypersurfac.pdf"
+    ],
+    "is_answerable": true,
+    "notes": "Generalizes Zhou's bound beyond 3 <= n+1 <= 7; components with multiplicity >= 3 are stable and the summed index of components with multiplicity <= 2 is at most p."
+  }
+]
